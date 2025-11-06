@@ -1,0 +1,80 @@
+
+/* ================================
+   Fotos dos integrantes
+   ================================ */
+.card img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 3px solid #6A0DAD;
+  box-shadow: 0 0 10px rgba(176, 102, 255, 0.5);
+}
+/* ================================
+   Tema Dark Black Sabbath
+   ================================ */
+
+body {
+  background-color: #0a0a0a;
+  color: #dcdcdc;
+  font-family: 'Arial', sans-serif;
+}
+
+header {
+  background: linear-gradient(180deg, #000000, #1a1a1a);
+  border-bottom: 2px solid #6A0DAD;
+}
+
+.nav-link {
+  color: #bdbdbd !important;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+.nav-link:hover,
+.nav-link.active {
+  color: #B066FF !important;
+}
+
+h1, h2, h3, h4 {
+  color: #B066FF;
+  text-shadow: 0 0 10px rgba(176, 102, 255, 0.7);
+}
+
+.btn-primary {
+  background-color: #6A0DAD;
+  border: none;
+}
+.btn-primary:hover {
+  background-color: #B066FF;
+  transform: scale(1.05);
+}
+
+/* Cards */
+.card {
+  background: #111;
+  border: 1px solid #6A0DAD;
+  color: #dcdcdc;
+}
+.card:hover {
+  box-shadow: 0 0 20px rgba(176, 102, 255, 0.4);
+}
+
+/* Formulário */
+.formulario {
+  background-color: #111;
+  border: 2px solid #6A0DAD;
+  box-shadow: 0 0 20px rgba(176, 102, 255, 0.5);
+}
+
+/* Footer */
+footer {
+  background: #000;
+  border-top: 2px solid #6A0DAD;
+  color: #bdbdbd;
+}
+footer i {
+  color: #B066FF;
+  transition: color 0.3s;
+}
+footer i:hover {
+  color: #fff;
+}
